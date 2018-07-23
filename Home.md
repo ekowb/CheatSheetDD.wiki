@@ -10,9 +10,9 @@ A user opens the app and sees the category screen, with three main sections to a
 
 # Technical
 ## Models
-Sections
-Topics
-User?
+* Sections
+* Topics
+* User?
 
 ## Views
 ListSections and ListTopics TableView Cells, Article Views, Menu view

@@ -1,10 +1,11 @@
 Welcome to the CheatSheet wiki!
 
 # My App Name
-Cheat Sheet is an app meant to help young adults with information on basic, practical life skills and issues by providing reference sheets for topics people may forget or want a concise way to view and understand.
+Cheat Sheet is an app meant to help college students by providing custom reminders for both their educational and extracurricular deadlines
 
 ## Audience
-American, ~College Age, Unmarried Young Adults (18-25) may use this app to either quickly learn useful skills they haven't developed yet or quickly reference things they often forget in daily life such as laundry labels, volume conversions, or how to change a tire.
+College-Age Young Adults (18-25) may use this app to either quickly learn useful skills they haven't developed yet or quickly reference things they need to remember in campus life such as weekly chores, exam dates, financial aid deadlines, or athletic events.
+
 ## Experience
 A user opens the app and sees the category screen, with three main sections to access the reference sheets of info. Each category is expandable into individual subtopics and each subtopic opens into a scrollable view and sectioned headers accessible in a menu view.
 
@@ -36,7 +37,7 @@ ListSections and ListTopics TableView Cells, Article Views, Menu view
 ​
 ## Week 5 - Finish Features
 [List of tasks to complete the implementation of features]
-- Additional Business/Social Sections
+- Additional
 - Personal Cheat/Reference Sheet Option
 - Favorites Tab
 - [...]
